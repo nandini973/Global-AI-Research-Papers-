@@ -269,4 +269,4 @@ Slicers on every page: Year, Era, AI Relevance, Publication Type, plus a Reset b
 
 ## License
 
-Academic project. Add a license of your choice (for example MIT) before making the repository public.
+Academic project - RV UNIVERSITY
